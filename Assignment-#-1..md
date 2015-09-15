@@ -12,4 +12,16 @@
               objects belong to the string class.
       
       Difference between Object and Class:
-                
+
+             Object:	                                                 Class:
+Is an instance of a class . 	                        Is template for which objects are created.
+Is a real world entity as like Pen, mobile, chair.	Is a logical entity.
+Object is created through new keyword.
+e.g     Student s1 = new student();	                Is declared using class keyword.
+e.g       class Student {}
+Allocates memory when it is created.	                Doesn’t allocated memory when it is created.
+Many ways to create object.
+New keyword,  new Instance () method.                	Only one way to define class in Java using class keyword.
+	
+	
+   
