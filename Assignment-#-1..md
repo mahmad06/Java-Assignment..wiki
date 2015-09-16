@@ -1,17 +1,17 @@
       
-     **Object in Java**:
+Q.1.     **Object in Java**:
       ** An Objects are entities in your program that you manipulate by calling methods. Collection of fields ( object state,data members,instance variable).**     
          Each object has its own memory for maintaining state (fields).
          All objects of the same type share same code.
          for Example,  Suppose water heater as an object that can carry out the "get hot water" method.
                        When you call that method to enjoy a hot shower, you  don't care whether the water 
                        uses gas heater or solar power.
-      What is Class:
+Q.2.      What is Class:
               A class describes a set of objects with the same behavior.
               For Example, In Java Program : System.out object belongs to the print stream class. Or " Hello World"
               objects belong to the string class.
       
-      Difference between Object and Class:
+Q.3.      Difference between Object and Class:
 
              Object:	                                                 Class:
 Is an instance of a class . 	                        Is template for which objects are created.
@@ -24,29 +24,36 @@ Many ways to create object.
 New keyword,  new Instance () method.                	Only one way to define class in Java using class keyword.
 	
 	
-   Data Types in Java:
-   Java has Eight Primitive data types, including four integer, two floating point values.
-   Each of the number type has a different range.
+ Q.4.  Data Types in Java:
+       Java has Eight Primitive data types, including four integer, two floating point values.
+       Each of the number type has a different range.
 
-       primitive types:
+      Primitive Data types:
  
-       Type:                                   Description:                                      Size:
+       Type:                                  Description:                           Size in memory:     Syntax:  
                     
-       int                               minimum value:–2,147,483,648                          4 Bytes.
+       int                               minimum value:–2,147,483,648                  4 Bytes.      int a = 1000;
                                          maximum value: 2,147,483,647  
       
-       byte
+       byte                              minimum value: -128                           1 Byte.       byte b= -7;
+                                         Maximum value:  127
+      
+       short                             minimum value: -32,768                        2 Byte.     short s = 1000;         
+                                         Maximum value:  32767  
+      
+       long                              minimum value: –9,223,372,036,854,775,808     8 Byte.        long b =765;                       
+                                         Maximum value:  9,223,372,036,854,775,807
 
-       short
-  
-       long
+       double                            minimum value:                                8 Byte.      double d=12.5;           
+                                         Maximum value:
 
-       double
-
-       float
-   
-       char
-
+     
+      float                               minimum value:                               4 Byte.     float f = 90.8;                                                      
+                                          Maximum value:
+    
+      
+      char                                minimum value:   0                           2 Byte.     char a = 'M' ;                     
+                                          Maximum value:   65535
 
 
 
