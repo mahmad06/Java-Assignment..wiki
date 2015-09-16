@@ -29,6 +29,12 @@ New keyword,  new Instance () method.                	Only one way to define cla
 	
 	
  Q.4.  **Data Types in Java:**
+             
+           Primitive Data Types:  
+       A "data type" is a classification of data, which can store a specific type of information. Data types are primarily used in computer programming, in which variables are created to store data. 
+      
+       The term "data type" and "primitive data type" are often used interchangeably. Primitive data types are predefined types of data, which are supported by the programming language. i.e int,float etc.
+
        Java has Eight Primitive data types, including four integer, two floating point values.
        Each of the number type has a different range.
 
@@ -60,4 +66,6 @@ New keyword,  new Instance () method.                	Only one way to define cla
                                           Maximum value:   65535
 
 
-
+         Non Primitive Data Types:
+  
+         Non-primitive data types are not defined by the programming language, but are instead created by the programmer itself. They are sometimes called "reference variables," or "object references," since they reference a memory location, which store the data. In "Java programming language", non-primitive data types are simply called "objects" because they are created, rather than predefined data types. While an object may contain any type of data, the information referenced by the object may still be stored as a primitive data type. 
