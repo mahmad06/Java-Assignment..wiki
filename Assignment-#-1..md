@@ -19,9 +19,22 @@ Is a real world entity as like Pen, mobile, chair.	Is a logical entity.
 Object is created through new keyword.
 e.g     Student s1 = new student();	                Is declared using class keyword.
 e.g       class Student {}
-Allocates memory when it is created.	                Doesn’t allocated memory when it is created.
+Allocates memory when it is created.	                Does not allocated memory when it is created.
 Many ways to create object.
 New keyword,  new Instance () method.                	Only one way to define class in Java using class keyword.
 	
 	
-   
+   Data Types in Java:
+   Java has Eight Primitive data types, including four integer, two floating point values.
+   Each of the da
+
+
+
+
+
+
+
+
+
+
+
