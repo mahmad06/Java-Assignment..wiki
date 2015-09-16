@@ -26,14 +26,26 @@ New keyword,  new Instance () method.                	Only one way to define cla
 	
    Data Types in Java:
    Java has Eight Primitive data types, including four integer, two floating point values.
-   Each of the da
+   Each of the number type has a different range.
 
+       primitive types:
+ 
+       Type:                                   Description:                                      Size:
+                    
+       int                               minimum value:–2,147,483,648                          4 Bytes.
+                                         maximum value: 2,147,483,647  
+      
+       byte
 
+       short
+  
+       long
 
+       double
 
-
-
-
+       float
+   
+       char
 
 
 
