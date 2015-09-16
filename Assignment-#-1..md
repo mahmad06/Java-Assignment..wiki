@@ -6,7 +6,7 @@ Q.1.     **Object in Java**:
          for Example,  Suppose water heater as an object that can carry out the "get hot water" method.
                        When you call that method to enjoy a hot shower, you  don't care whether the water 
                        uses gas heater or solar power.
-Q.2.      What is Class:
+Q.2.       **What is Class:**
               A class describes a set of objects with the same behavior.
               For Example, In Java Program : System.out object belongs to the print stream class. Or " Hello World"
               objects belong to the string class.
