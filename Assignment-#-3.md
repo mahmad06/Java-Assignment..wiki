@@ -14,16 +14,29 @@
      public class CreateFile
 {
      public static void main (String abc[])
+
 {
+
      File file = new File("C:\\ahmad.txt");
-     boolean fvar = file.createNewFile();
+ 
+    boolean fvar = file.createNewFile();
+
      if (fvar)
+
 {
+
     System.out.println("File created Successfully");
+
 }
+
 else 
+
 {
+
   System.out.println("File Already Exists");
+
 }
+
 }
+
 }
